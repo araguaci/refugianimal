@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Refugianimal | Ajuda para abrigos de animais</title>
+<meta name="description" content="Metas pequenas e concretas para ajudar abrigos de animais. Versão de demonstração.">
+<link rel="canonical" href="https://refugianimal.org/contas.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='10' fill='%23123b36'/%3E%3Cpath d='M8 23 24 10l16 13' fill='none' stroke='%23ffc53d' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cg fill='%23fff'%3E%3Cellipse cx='24' cy='34' rx='6.5' ry='5'/%3E%3Ccircle cx='15.5' cy='28.5' r='2.6'/%3E%3Ccircle cx='21' cy='24.5' r='2.6'/%3E%3Ccircle cx='27' cy='24.5' r='2.6'/%3E%3Ccircle cx='32.5' cy='28.5' r='2.6'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/bricolage-grotesque@5/index.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="demo"><div class="wrap" data-t="demo"></div></div>
+<header><div class="wrap">
+  <a class="logo" href="/">
+    <svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="10" fill="#123b36"/><path d="M8 23 24 10l16 13" fill="none" stroke="#ffc53d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><g fill="#fff"><ellipse cx="24" cy="34" rx="6.5" ry="5"/><circle cx="15.5" cy="28.5" r="2.6"/><circle cx="21" cy="24.5" r="2.6"/><circle cx="27" cy="24.5" r="2.6"/><circle cx="32.5" cy="28.5" r="2.6"/></g></svg>
+    Refugianimal</a>
+  <select id="lang" aria-label="Idioma / Language / Idioma"><option value="pt">Português</option><option value="en">English</option><option value="es">Español</option></select>
+</div></header>
+<main><section><div class="wrap narrow">
+  <a class="back" id="back" href="/" data-t="back"></a>
+  <div id="page"></div>
+</div></section></main>
+<footer><div class="wrap" data-t="foot"></div></footer>
+<script src="model.js"></script>
+<script src="app.js"></script>
+<script>
+const T={"pt": {"title": "Prestação de contas | Refugianimal", "demo": "Demonstração: contas e comprovantes fictícios. Não informe dados reais.", "back": "Voltar para a campanha", "load": "Carregando as contas.", "fail": "As contas não carregaram. Recarregue a página para tentar de novo.", "nf": "Esta campanha não existe neste navegador.", "h": "Contas de {n}", "open": "A prestação de contas abre quando a meta estiver completa. Faltam {v}.", "form": "O que o abrigo gastou?", "formp": "Esta é a visão do abrigo. Informe os gastos de {v} recebidos. Pelo menos {m} precisam ter comprovante.", "it": "Gasto {n}", "cat": "Tipo", "doc": "Número do comprovante", "val": "Valor em R$", "rem": "Remover", "add": "Adicionar gasto", "ex": "Preencher exemplo", "send": "Enviar contas", "cats": ["Ração", "Remédios e veterinário", "Limpeza", "Equipe", "Obras e reparos", "Outro"], "rec": "Recebido", "sp": "Comprovado", "lf": "Fica para a próxima meta, em reais inteiros", "ov": "Coberto pelo abrigo", "e_empty": "Adicione pelo menos um gasto.", "e_fields": "Preencha tipo, comprovante e valor de cada gasto.", "e_dup": "Há um comprovante repetido. Cada um só pode ser usado uma vez.", "e_low": "Faltam comprovantes: o mínimo é {m}.", "r0": "Meta {n}", "wait": "Em conferência", "waitp": "Outra pessoa, e não o abrigo, confere os comprovantes antes de a próxima meta abrir.", "chk": "Simular conferência", "ok": "Contas conferidas", "okp": "A próxima meta já pode ser aberta.", "nx": "Abrir a próxima meta", "foot": "Refugianimal, projeto em desenvolvimento."}, "en": {"title": "Accounts | Refugianimal", "demo": "Demo: fictional accounts and receipts. Do not enter real data.", "back": "Back to the campaign", "load": "Loading the accounts.", "fail": "The accounts did not load. Reload the page to try again.", "nf": "This campaign does not exist in this browser.", "h": "Accounts for {n}", "open": "Reporting opens when the goal is met. {v} left.", "form": "What did the shelter spend?", "formp": "This is the shelter's view. List how {v} was spent. At least {m} must have a receipt.", "it": "Expense {n}", "cat": "Type", "doc": "Receipt number", "val": "Amount in R$", "rem": "Remove", "add": "Add expense", "ex": "Fill in an example", "send": "Send accounts", "cats": ["Food", "Medicine and vet", "Cleaning", "Staff", "Building and repairs", "Other"], "rec": "Received", "sp": "Accounted for", "lf": "Moves to the next goal, in whole reais", "ov": "Covered by the shelter", "e_empty": "Add at least one expense.", "e_fields": "Fill in the type, receipt and amount of each expense.", "e_dup": "A receipt is repeated. Each one can be used only once.", "e_low": "Receipts are missing: the minimum is {m}.", "r0": "Goal {n}", "wait": "Under review", "waitp": "Someone other than the shelter checks the receipts before the next goal opens.", "chk": "Simulate review", "ok": "Accounts checked", "okp": "The next goal can now be opened.", "nx": "Open the next goal", "foot": "Refugianimal, a project in development."}, "es": {"title": "Rendición de cuentas | Refugianimal", "demo": "Demostración: cuentas y comprobantes ficticios. No ingreses datos reales.", "back": "Volver a la campaña", "load": "Cargando las cuentas.", "fail": "Las cuentas no cargaron. Recarga la página para intentar de nuevo.", "nf": "Esta campaña no existe en este navegador.", "h": "Cuentas de {n}", "open": "La rendición de cuentas se abre cuando la meta está completa. Faltan {v}.", "form": "¿En qué gastó el refugio?", "formp": "Esta es la vista del refugio. Informa los gastos de {v} recibidos. Al menos {m} deben tener comprobante.", "it": "Gasto {n}", "cat": "Tipo", "doc": "Número del comprobante", "val": "Monto en R$", "rem": "Quitar", "add": "Agregar gasto", "ex": "Completar ejemplo", "send": "Enviar cuentas", "cats": ["Alimento", "Remedios y veterinario", "Limpieza", "Equipo", "Obras y reparaciones", "Otro"], "rec": "Recibido", "sp": "Comprobado", "lf": "Pasa a la próxima meta, en reales enteros", "ov": "Cubierto por el refugio", "e_empty": "Agrega al menos un gasto.", "e_fields": "Completa tipo, comprobante y monto de cada gasto.", "e_dup": "Hay un comprobante repetido. Cada uno se puede usar una sola vez.", "e_low": "Faltan comprobantes: el mínimo es {m}.", "r0": "Meta {n}", "wait": "En verificación", "waitp": "Otra persona, y no el refugio, revisa los comprobantes antes de que se abra la próxima meta.", "chk": "Simular verificación", "ok": "Cuentas verificadas", "okp": "Ya se puede abrir la próxima meta.", "nx": "Abrir la próxima meta", "foot": "Refugianimal, proyecto en desarrollo."}};
+const $=s=>document.querySelector(s),D=Demo,id=new URLSearchParams(location.search).get("id");
+let L=D.lang(T),M=null,state="load",items=[{cat:"",doc:"",value:""}];
+const put=(s,o)=>s.replace(/\{(\w+)\}/g,(_,k)=>o[k]);
+const cur=()=>D.all(M).find(c=>c.id===id);
+const clean=()=>items.map(x=>({cat:x.cat===""?-1:+x.cat,doc:x.doc.trim(),value:Math.round(Number(String(x.value).replace(",","."))*100)/100}));
+const min=c=>Math.ceil(c.raised*D.MINSPENT);
+function totals(rec,sp){const t=T[L],df=Math.round((rec-sp)*100)/100;
+  return `<dl class="sumr"><div><dt>${t.rec}</dt><dd>${D.money(L,rec)}</dd></div><div><dt>${t.sp}</dt><dd>${D.money(L,sp)}</dd></div><div><dt>${df>=0?t.lf:t.ov}</dt><dd>${D.money(L,df>=0?Math.floor(df):-df)}</dd></div></dl>`}
+function table(r){const t=T[L];return `<div class="scroll"><table><thead><tr><th>${t.cat}</th><th>${t.doc}</th><th class="n">${t.val}</th></tr></thead><tbody>${r.items.map(x=>`<tr><td>${t.cats[x.cat]}</td><td>${D.esc(x.doc)}</td><td class="n">${D.money(L,x.value)}</td></tr>`).join("")}</tbody></table></div>${totals(r.received,D.spent(r))}`}
+function form(c){const t=T[L];return `<h2 style="margin-top:28px;font-size:1.6rem">${t.form}</h2><p class="note">${put(t.formp,{v:D.money(L,c.raised),m:D.money(L,min(c))})}</p><form id="rep" novalidate><div class="items">${items.map((x,i)=>`<fieldset class="item"><legend>${put(t.it,{n:i+1})}</legend><div class="f"><label for="c${i}">${t.cat}</label><select id="c${i}" data-k="cat" data-i="${i}"><option value=""></option>${t.cats.map((n,j)=>`<option value="${j}"${String(x.cat)===String(j)?" selected":""}>${n}</option>`).join("")}</select></div><div class="f"><label for="d${i}">${t.doc}</label><input id="d${i}" data-k="doc" data-i="${i}" maxlength="30" autocomplete="off" value="${D.esc(x.doc)}"></div><div class="f"><label for="v${i}">${t.val}</label><input id="v${i}" data-k="value" data-i="${i}" inputmode="decimal" value="${D.esc(x.value)}"></div><button class="x" type="button" data-rm="${i}" aria-label="${t.rem}: ${put(t.it,{n:i+1})}"${items.length<2?" disabled":""}>${t.rem}</button></fieldset>`).join("")}</div><div class="acts"><button class="btn" type="button" id="addi"${items.length>=8?" disabled":""}>${t.add}</button><button class="btn" type="button" id="exi">${t.ex}</button></div><div id="tot" aria-live="polite">${live(c)}</div><p class="err" id="err" role="alert"></p><button class="btn main" type="submit">${t.send}</button></form>`}
+function live(c){return totals(c.raised,D.spent({items:clean().filter(x=>x.value>0)}))}
+function one(c,r){const t=T[L],now=r===c.report;
+  return `<article class="report"><h2>${put(t.r0,{n:r.cycle+1})}</h2><p class="tag ${r.ok?"ok":"wait"}">${r.ok?t.ok:t.wait}</p>${table(r)}${now&&!r.ok?`<p class="note">${t.waitp}</p><div class="acts"><button class="btn main" id="chk" type="button">${t.chk}</button></div>`:""}${now&&r.ok?`<p class="note">${t.okp}</p><div class="acts"><button class="btn main" id="nx" type="button">${t.nx}</button></div>`:""}</article>`}
+function render(){const t=T[L];document.documentElement.lang=D.LOC[L];$("#lang").value=L;document.title=t.title;
+  document.querySelectorAll("[data-t]").forEach(e=>e.textContent=t[e.dataset.t]);
+  if(!M){$("#page").innerHTML=`<p class="lead">${t[state]}</p>`;return}
+  const c=cur();if(!c){$("#page").innerHTML=`<h1>${t.nf}</h1>`;return}
+  $("#back").href="doar.html?id="+encodeURIComponent(id);const h=put(t.h,{n:D.name(c,L)});document.title=h+" | Refugianimal";
+  $("#page").innerHTML=`<h1 id="top" tabindex="-1">${D.esc(h)}</h1><p class="meta" style="margin-top:8px">${D.SHELTER[L][c.shelter]}</p>${!c.report?(c.left>0||!c.ok?`<p class="story" style="margin-top:20px">${put(t.open,{v:D.money(L,c.left)})}</p>`:form(c)):""}${c.reports.map(r=>one(c,r)).join("")}`}
+document.addEventListener("input",e=>{const k=e.target.dataset.k;if(!k)return;items[+e.target.dataset.i][k]=e.target.value;$("#tot").innerHTML=live(cur());$("#err").textContent=""});
+document.addEventListener("click",e=>{const x=e.target;if(!M)return;
+  if(x.id==="addi"){items.push({cat:"",doc:"",value:""});render();$("#c"+(items.length-1)).focus()}
+  else if(x.dataset.rm){items.splice(+x.dataset.rm,1);render();$("#addi").focus()}
+  else if(x.id==="exi"){const c=cur(),b="DEMO-"+(c.cycle+2);items=[[0,.6],[1,.22],[2,.13]].map(([cat,p],i)=>({cat,doc:b+"0"+(i+1),value:String(Math.max(1,Math.round(c.raised*p)))}));render();$("#exi").focus()}
+  else if(x.id==="chk"){D.approveReport(cur());render();$("#nx").focus()}
+  else if(x.id==="nx"){D.nextRound(cur());location.href="doar.html?id="+encodeURIComponent(id)}});
+document.addEventListener("submit",e=>{if(e.target.id!=="rep")return;e.preventDefault();const c=cur(),v=clean(),k=D.checkReport(c,v);
+  if(k){$("#err").textContent=put(T[L]["e_"+k]||"",{m:D.money(L,min(c))});return}
+  D.report(c,v);items=[{cat:"",doc:"",value:""}];render();$("#top").focus();scrollTo(0,0)});
+$("#lang").addEventListener("change",e=>{L=e.target.value;D.setLang(L);render()});
+render();
+D.model().then(m=>{M=m}).catch(()=>{state="fail"}).then(render);
+</script>
+</body>
+</html>

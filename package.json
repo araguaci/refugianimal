@@ -1,0 +1,9 @@
+{
+  "name": "refugianimal",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Small, explained funding goals for animal shelters",
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test" }
+}

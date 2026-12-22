@@ -1,0 +1,12 @@
+.vercel
+.env*
+node_modules/
+.ipynb_checkpoints/
+.DS_Store
+
+# Competition data must never be committed
+train.csv
+test.csv
+*_images/
+*_metadata/
+*_sentiment/

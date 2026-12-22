@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Refugianimal | Ajuda para abrigos de animais</title>
+<meta name="description" content="Metas pequenas e concretas para ajudar abrigos de animais. Versão de demonstração.">
+<link rel="canonical" href="https://refugianimal.org/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='10' fill='%23123b36'/%3E%3Cpath d='M8 23 24 10l16 13' fill='none' stroke='%23ffc53d' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cg fill='%23fff'%3E%3Cellipse cx='24' cy='34' rx='6.5' ry='5'/%3E%3Ccircle cx='15.5' cy='28.5' r='2.6'/%3E%3Ccircle cx='21' cy='24.5' r='2.6'/%3E%3Ccircle cx='27' cy='24.5' r='2.6'/%3E%3Ccircle cx='32.5' cy='28.5' r='2.6'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/bricolage-grotesque@5/index.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="demo"><div class="wrap" data-t="demo"></div></div>
+<header><div class="wrap">
+  <a class="logo" href="#top">
+    <svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="10" fill="#123b36"/><path d="M8 23 24 10l16 13" fill="none" stroke="#ffc53d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><g fill="#fff"><ellipse cx="24" cy="34" rx="6.5" ry="5"/><circle cx="15.5" cy="28.5" r="2.6"/><circle cx="21" cy="24.5" r="2.6"/><circle cx="27" cy="24.5" r="2.6"/><circle cx="32.5" cy="28.5" r="2.6"/></g></svg>
+    Refugianimal</a>
+  <select id="lang" aria-label="Idioma / Language / Idioma"><option value="pt">Português</option><option value="en">English</option><option value="es">Español</option></select>
+</div></header>
+<main id="top">
+  <div class="hero"><div class="wrap">
+    <div><h1 data-t="h1"></h1><p class="lead" data-t="lead"></p></div>
+    <div class="feature" id="feature" aria-live="polite"></div>
+  </div></div>
+  <section><div class="wrap"><h2 data-t="needs"></h2><div class="filters" id="filters" role="group"></div><div class="needs" id="needs"></div></div></section>
+  <section class="done" id="doneSec" hidden><div class="wrap"><h2 data-t="dn"></h2><p class="note" data-t="dnp"></p><div class="rows" id="done"></div></div></section>
+  <section class="how"><div class="wrap"><h2 data-t="how"></h2><ol>
+    <li><h3 data-t="s1"></h3><p data-t="s1p"></p></li>
+    <li><h3 data-t="s2"></h3><p data-t="s2p"></p></li>
+    <li><h3 data-t="s3"></h3><p data-t="s3p"></p></li>
+  </ol></div></section>
+  <section class="shelter"><div class="wrap"><h2 data-t="sh"></h2><div><p data-t="shp"></p><p data-t="shp2"></p><p><a class="golink" href="abrigo.html" data-t="shl"></a></p></div></div></section>
+</main>
+<footer><div class="wrap"><span data-t="foot"></span> <button class="x" id="reset" type="button" data-t="reset"></button></div></footer>
+<script src="model.js"></script>
+<script src="app.js"></script>
+<script>
+const T={
+pt:{dn:"Metas completas",dnp:"Uma nova meta só abre depois que o abrigo presta contas.",rok:"Contas conferidas",rw:"Contas em conferência",rn:"Aguardando as contas",rs:"{r} recebidos, {s} comprovados",rr:"{r} recebidos",title:"Refugianimal | Ajuda para abrigos de animais",h1:"Encha a tigela de quem espera um lar.",how:"Como vai funcionar",s1:"O abrigo mostra o que falta",s1p:"Cada pedido tem valor, prazo e comprovante.",s2:"Você completa uma parte",s2p:"O dinheiro vai direto para a conta do abrigo.",s3:"O abrigo presta contas",s3p:"Quem ajudou recebe a prova de que a meta foi cumprida.",sh:"Você cuida de um abrigo?",shp:"Estamos convidando os primeiros abrigos brasileiros. Nenhum abrigo real aparece aqui sem autorização.",shp2:"O cadastro ainda não está aberto, mas você já pode testar a tela com dados fictícios.",shl:"Testar a tela do abrigo",foot:"Refugianimal, projeto em desenvolvimento.",of:"de",left:"faltam",done:"Meta completa",level:"Tigela {p}% cheia",demo:"Demonstração: os animais e abrigos são fictícios e nenhum pagamento é real.",lead:"Escolha um animal, veja por que a meta tem esse valor e simule uma ajuda.",needs:"Quem precisa agora",all:"Todos",mon:"Apadrinhamento mensal",one:"Meta única",help:"Ajudar {n}",see:"Ver campanha",least:"Quem recebeu menos ajuda até agora",pend:"Em verificação",load:"Calculando as metas.",fail:"As metas não carregaram. Recarregue a página para tentar de novo.",reset:"Zerar a demonstração",match:"Empresa Exemplo dobra as próximas doações, até {v}.",none:"Nenhum animal neste grupo."},
+en:{dn:"Goals met",dnp:"A new goal opens only after the shelter reports how the money was used.",rok:"Accounts checked",rw:"Accounts under review",rn:"Waiting for the accounts",rs:"{r} received, {s} accounted for",rr:"{r} received",title:"Refugianimal | Help for animal shelters",h1:"Fill the bowl of someone waiting for a home.",how:"How it will work",s1:"The shelter shows what is missing",s1p:"Each request has an amount, a deadline and a receipt.",s2:"You cover a part",s2p:"The money goes straight to the shelter's account.",s3:"The shelter reports back",s3p:"Everyone who helped gets proof that the goal was met.",sh:"Do you run a shelter?",shp:"We are inviting the first Brazilian shelters. No real shelter appears here without permission.",shp2:"Registration is not open yet, but you can already try the screen with made-up data.",shl:"Try the shelter screen",foot:"Refugianimal, a project in development.",of:"of",left:"left",done:"Goal met",level:"Bowl {p}% full",demo:"Demo: the animals and shelters are fictional and no payment is real.",lead:"Pick an animal, see why the goal has that amount and simulate your help.",needs:"Who needs help now",all:"All",mon:"Monthly sponsorship",one:"One-off goal",help:"Help {n}",see:"See campaign",least:"Least helped so far",pend:"Under review",load:"Working out the goals.",fail:"The goals did not load. Reload the page to try again.",reset:"Reset the demo",match:"Example Company doubles the next donations, up to {v}.",none:"No animals in this group."},
+es:{dn:"Metas completas",dnp:"Una nueva meta solo se abre después de que el refugio rinde cuentas.",rok:"Cuentas verificadas",rw:"Cuentas en verificación",rn:"Esperando las cuentas",rs:"{r} recibidos, {s} comprobados",rr:"{r} recibidos",title:"Refugianimal | Ayuda para refugios de animales",h1:"Llena el plato de quien espera un hogar.",how:"Cómo va a funcionar",s1:"El refugio muestra lo que falta",s1p:"Cada pedido tiene monto, plazo y comprobante.",s2:"Tú completas una parte",s2p:"El dinero va directo a la cuenta del refugio.",s3:"El refugio rinde cuentas",s3p:"Quien ayudó recibe la prueba de que la meta se cumplió.",sh:"¿Cuidas un refugio?",shp:"Estamos invitando a los primeros refugios brasileños. Ningún refugio real aparece aquí sin autorización.",shp2:"El registro todavía no está abierto, pero ya puedes probar la pantalla con datos ficticios.",shl:"Probar la pantalla del refugio",foot:"Refugianimal, proyecto en desarrollo.",of:"de",left:"faltan",done:"Meta completa",level:"Plato {p}% lleno",demo:"Demostración: los animales y refugios son ficticios y ningún pago es real.",lead:"Elige un animal, mira por qué la meta tiene ese valor y simula una ayuda.",needs:"Quién necesita ayuda ahora",all:"Todos",mon:"Apadrinamiento mensual",one:"Meta única",help:"Ayudar a {n}",see:"Ver campaña",least:"Quien recibió menos ayuda hasta ahora",pend:"En verificación",load:"Calculando las metas.",fail:"Las metas no cargaron. Recarga la página para intentar de nuevo.",reset:"Reiniciar la demostración",match:"Empresa Ejemplo duplica las próximas donaciones, hasta {v}.",none:"Ningún animal en este grupo."}};
+const $=s=>document.querySelector(s),D=Demo;
+let L=D.lang(T),M=null,state="load",F="all";
+function card(c,big){
+  const t=T[L],n=D.esc(D.name(c,L)),s=c.raised/c.goal,H=big?"h2":"h3",full=c.left<=0;
+  return D.bowl((big?"h-":"")+c.id,s,t.level.replace("{p}",Math.round(s*100)))+`<p class="kind">${big?t.least+". ":""}${c.e.monthly?t.mon:t.one}</p><${H}>${n}</${H}><p class="meta">${D.SHELTER[L][c.shelter]}</p>${c.matchLeft&&!full?`<p class="meta">${t.match.replace("{v}",D.money(L,c.matchLeft))}</p>`:""}<div class="sum"><span><strong>${D.money(L,c.raised)}</strong> ${t.of} ${D.money(L,c.goal)}</span><span${c.ok?"":' class="state"'}>${!c.ok?t.pend:full?t.done:t.left+" "+D.money(L,c.left)}</span></div>`+
+  (big?`<div class="amounts"><a class="golink dark" href="doar.html?id=${encodeURIComponent(c.id)}">${t.help.replace("{n}",n)}</a></div>`:`<a class="btn" href="doar.html?id=${encodeURIComponent(c.id)}">${c.ok&&!full?t.help.replace("{n}",n):t.see}</a>`)}
+function render(){
+  const t=T[L];document.documentElement.lang=D.LOC[L];document.title=t.title;$("#lang").value=L;
+  document.querySelectorAll("[data-t]").forEach(e=>e.textContent=t[e.dataset.t]);
+  $("#filters").innerHTML=["all","mon","one"].map(k=>`<button class="chip" type="button" data-f="${k}" aria-pressed="${F===k}">${t[k]}</button>`).join("");
+  if(!M){$("#feature").innerHTML=`<p class="lead">${t[state]}</p>`;$("#needs").innerHTML="";return}
+  const cs=D.all(M),open=cs.filter(c=>c.ok&&c.left>0).sort((a,b)=>a.raised/a.goal-b.raised/b.goal),hero=open[0];
+  $("#feature").innerHTML=hero?card(hero,true):`<h2>${t.done}</h2>`;
+  const rest=[...cs.filter(c=>!c.ok),...open.slice(1)].filter(c=>F==="all"||(F==="mon")===c.e.monthly);
+  $("#needs").innerHTML=rest.map(c=>`<article class="need">${card(c)}</article>`).join("")||`<p class="note">${t.none}</p>`;
+  const full=cs.filter(c=>c.ok&&c.left<=0);$("#doneSec").hidden=!full.length;
+  $("#done").innerHTML=full.map(c=>{const r=c.report;return `<a href="contas.html?id=${encodeURIComponent(c.id)}"><strong>${D.esc(D.name(c,L))}</strong><span>${(r?t.rs:t.rr).replace("{r}",D.money(L,c.raised)).replace("{s}",r?D.money(L,D.spent(r)):"")}</span><span class="tag ${r&&r.ok?"ok":"wait"}">${!r?t.rn:r.ok?t.rok:t.rw}</span></a>`}).join("")}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-f]");if(b){F=b.dataset.f;render();$(`[data-f="${F}"]`).focus()}
+  if(e.target.id==="reset"){D.reset();F="all";render();scrollTo(0,0)}});
+$("#lang").addEventListener("change",e=>{L=e.target.value;D.setLang(L);render()});
+addEventListener("pageshow",e=>{if(e.persisted)location.reload()});
+render();
+D.model().then(m=>{M=m}).catch(()=>{state="fail"}).then(render);
+</script>
+</body>
+</html>
