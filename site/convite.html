@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Convites para abrigos | Refugianimal</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='10' fill='%23123b36'/%3E%3Cpath d='M8 23 24 10l16 13' fill='none' stroke='%23ffc53d' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cg fill='%23fff'%3E%3Cellipse cx='24' cy='34' rx='6.5' ry='5'/%3E%3Ccircle cx='15.5' cy='28.5' r='2.6'/%3E%3Ccircle cx='21' cy='24.5' r='2.6'/%3E%3Ccircle cx='27' cy='24.5' r='2.6'/%3E%3Ccircle cx='32.5' cy='28.5' r='2.6'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/bricolage-grotesque@5/index.css">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0d211e);--ink:light-dark(#123b36,#e6f3ed);--soft:light-dark(#48665f,#a9c6bb);--mint:light-dark(#dcefe6,#17352f);--field:light-dark(#fff,#0d211e);--line:light-dark(#8fb3a4,#4a7467);--sun:#ffc53d;--bad:light-dark(#9c2b12,#ffb39e);--bub:light-dark(#fff,#214a41)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Bricolage Grotesque Variable",system-ui,sans-serif;overflow-x:clip}
+h1,h2,p{margin:0}h1,h2{line-height:1.1;letter-spacing:-.02em;font-weight:750}
+button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid var(--ink);outline-offset:2px}[hidden]{display:none!important}
+.w{width:min(1200px,100% - 32px);margin-inline:auto}
+.b{min-height:44px;padding:0 16px;border:2px solid var(--ink);border-radius:11px;background:none;font-weight:600}.b:hover{background:var(--mint)}
+.s{color:var(--soft);font-size:.94rem}.bad{color:var(--bad);font-weight:600}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+header{padding:22px 0 16px}h1{font-size:clamp(1.9rem,4.4vw,2.7rem)}header .s{margin-top:6px}
+#list{display:flex;gap:8px;overflow-x:auto;padding:4px 3px 16px}
+#list button{flex:none;min-height:56px;text-align:left;padding:7px 14px;border:2px solid var(--line);border-radius:12px;background:none;line-height:1.25}
+#list b{display:block;font-weight:600}#list small{font-size:.85rem;color:var(--soft)}
+#list button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--bg)}#list button[aria-pressed=true] small{color:inherit}
+</style>
+<header><div class="w"><h1>Convites para abrigos</h1><p class="s" id="save" role="status">Abrindo seus contatos.</p>
+<div class="a"><button type="button" class="b" id="exp">Baixar cópia</button><button type="button" class="b" id="imp">Abrir cópia</button><input type="file" id="arq" accept=".json,application/json" hidden></div></div></header>
+<div class="w"><div id="list" role="group" aria-label="Abrigos"></div></div>
+<style>
+main{background:var(--mint);padding:clamp(20px,3vw,40px) 0 48px}
+.g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:start}
+h2{font-size:1.35rem;margin-bottom:14px}
+label{display:block;font-weight:600;margin-bottom:12px}
+input,select,textarea{display:block;width:100%;min-height:46px;margin-top:4px;padding:9px 12px;border:1.5px solid var(--line);border-radius:10px;background:var(--field);font-weight:400;font-size:16px}
+textarea{resize:vertical;line-height:1.45}
+.r{display:grid;grid-template-columns:minmax(0,1fr) 84px;gap:12px}
+#fone{font-size:1.25rem;font-weight:600}#chk{margin:-6px 0 14px;font-size:.95rem}
+details{margin-top:6px}summary{min-height:44px;display:flex;align-items:center;cursor:pointer;font-weight:600;text-decoration:underline;text-underline-offset:3px}
+#msg{min-height:380px;padding:16px;border:0;border-radius:4px 18px 18px 18px;background:var(--bub)}
+.go{display:flex;align-items:center;justify-content:center;min-height:58px;margin-top:14px;padding:10px 18px;border-radius:14px;background:var(--sun);color:#123b36;font-weight:750;font-size:1.12rem;text-align:center;text-decoration:none;overflow-wrap:anywhere}
+.go:hover{background:#ffb70f}.go[aria-disabled=true]{background:var(--line);color:var(--bg);cursor:default}
+.a{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}main .b:hover{background:var(--bg)}header .a{margin-top:12px}#log{margin-top:12px}#note{margin:8px 0}
+@media(max-width:760px){.g{grid-template-columns:minmax(0,1fr)}}
+</style>
+<main><div class="w g" id="ed" hidden>
+<form id="f" autocomplete="off"><h2>Dados do abrigo</h2>
+<label>WhatsApp do abrigo, com DDD<input id="fone" type="tel" inputmode="tel" placeholder="(00) 90000-0000" aria-describedby="chk"></label><p id="chk" role="status"></p>
+<label>Nome do abrigo<input id="nome"></label>
+<label>Pessoa de contato, se souber<input id="pessoa"></label>
+<div class="r"><label>Cidade<input id="cidade"></label><label>UF<input id="uf" maxlength="2"></label></div>
+<label>Por que você procurou este abrigo<textarea id="motivo" rows="3"></textarea></label>
+<label>Situação<select id="sit"></select></label>
+<label>Anotações, só para você<textarea id="nota" rows="2"></textarea></label>
+<button type="button" class="b" id="del">Remover abrigo</button>
+<details><summary>Como você se apresenta</summary><label>Seu nome<input id="eu"></label><label>Profissão e cidade<input id="sobre"></label></details>
+</form>
+<section><h2>Mensagem</h2>
+<label>Tipo<select id="tipo"></select></label>
+<textarea id="msg" aria-label="Texto da mensagem"></textarea>
+<p class="s" id="note"></p>
+<a class="go" id="go" target="_blank" rel="noopener"></a>
+<p class="s" style="margin-top:8px">O WhatsApp abre com o texto pronto. Confira o nome do contato e toque em enviar.</p>
+<div class="a"><button type="button" class="b" id="sent">Já enviei</button><button type="button" class="b" id="copy">Copiar texto</button><button type="button" class="b" id="orig">Voltar ao texto original</button></div>
+<p class="s" id="log" role="status"></p></section>
+</div><div class="w" id="vazio" hidden><h2>Nenhum abrigo na lista</h2><p>Use "Novo abrigo" para começar ou "Abrir cópia" para trazer sua lista.</p></div></main>
+<script>
+{
+const OK="Salvo só neste navegador. Baixe uma cópia para não perder a lista.";
+const $=i=>document.getElementById(i),F=["fone","nome","pessoa","cidade","uf","motivo","sit","nota"],ME=["eu","sobre"];
+const SIT=["A convidar","Convidado","Aceitou testar","Já testou","Autorizou aparecer","Não quis participar"];
+const TIPO={convite:"Convite para testar",lembrete:"Lembrete, depois de alguns dias",teste:"Roteiro do teste, depois do sim",autoriza:"Pedido de autorização"};
+const DDD={AC:[68],AL:[82],AM:[92,97],AP:[96],BA:[71,73,74,75,77],CE:[85,88],DF:[61],ES:[27,28],GO:[61,62,64],MA:[98,99],MG:[31,32,33,34,35,37,38],MS:[67],MT:[65,66],PA:[91,93,94],PB:[83],PE:[81,87],PI:[86,89],PR:[41,42,43,44,45,46],RJ:[21,22,24],RN:[84],RO:[69],RR:[95],RS:[51,53,54,55],SC:[47,48,49],SE:[79],SP:[11,12,13,14,15,16,17,18,19],TO:[63]};
+let S=[],me={eu:"",sobre:""},cur=null,tipo="convite",db=null,undo=null,loaded=false;
+const C=()=>S.find(x=>x.id===cur),day=()=>new Date().toLocaleDateString("pt-BR");
+
+// Número: devolve {n,show,uf} ou {err}
+function tel(v){
+  const raw=String(v||"").trim();let d=raw.replace(/\D/g,"");
+  if(!d)return{err:"Informe o número para liberar a conversa."};
+  if(raw[0]==="+"&&!d.startsWith("55"))return d.length>=8&&d.length<=15?{n:d,show:"+"+d,uf:[]}:{err:"Número internacional incompleto."};
+  if((d.length===12||d.length===13)&&d.startsWith("55"))d=d.slice(2);
+  else if(d[0]==="0")d=d.slice(1);
+  if(d.length<10)return{err:"Faltam números. Use DDD e telefone."};
+  if(d.length>11)return{err:"Há números demais. Use só DDD e telefone."};
+  const a=+d.slice(0,2),uf=Object.keys(DDD).filter(u=>DDD[u].includes(a));
+  if(!uf.length)return{err:"O DDD "+d.slice(0,2)+" não existe."};
+  if(d.length===11&&d[2]!=="9")return{err:"Celular com 9 dígitos precisa começar com 9."};
+  if(d.length===10&&!/[2-5]/.test(d[2]))return{err:"Falta o 9 na frente do celular."};
+  return{n:"55"+d,show:`(${d.slice(0,2)}) ${d.slice(2,-4)}-${d.slice(-4)}`,uf,fixo:d.length===10};
+}
+function texto(c,t){
+  const n=(c.nome||"").trim()||"abrigo",oi=(c.pessoa||"").trim()?`Olá, ${c.pessoa.trim()}!`:"Olá!",eu=me.eu.trim()+(me.sobre.trim()?" e sou "+me.sobre.trim():""),j=(...p)=>p.filter(Boolean).join("\n\n");
+  if(t==="lembrete")return j(`${oi} Aqui é ${me.eu.trim()}, do Refugianimal.`,"Passei só para saber se vocês viram o convite para testar o site. São cerca de 10 minutos:\nhttps://refugianimal.org/abrigo.html","Se não for um bom momento, sem problema. Não vou insistir.");
+  if(t==="teste")return j(`${oi} Obrigado por topar o teste.`,"Abra https://refugianimal.org/abrigo.html e tente usar sem ajuda, com dados inventados:\n1. Preencha o perfil de um animal e calcule a meta.\n2. Publique a campanha na demonstração.\n3. Abra a campanha e veja como o doador entende o pedido.","Depois me conte, por texto ou áudio:\n1. Em que ponto você travou ou ficou em dúvida?\n2. A meta calculada faz sentido para a sua rotina?\n3. Quanto custa, em média, um dia de cuidado por animal?\n4. Conseguiriam mostrar comprovantes dos gastos todo mês?\n5. O que faltou para vocês usarem de verdade?","Posso citar suas respostas no texto do concurso, sem o nome do abrigo?");
+  if(t==="autoriza")return j(`${oi} Queria pedir uma autorização por escrito.`,`Posso mostrar o ${n} no site Refugianimal (https://refugianimal.org) e no material do concurso? Se sim, responda com:`,"1. \"Autorizo\", com seu nome e sua função no abrigo.\n2. O que posso mostrar: nome, cidade, número de animais, fotos.\n3. O nome e o CNPJ do abrigo, se houver.","O site ainda é uma demonstração e não recebe doações. Não preciso de senha, dados bancários nem documentos pessoais. Vocês podem pedir a retirada quando quiserem.");
+  return j(`${oi} Meu nome é ${eu}.`,(c.motivo||"").trim(),`Estou criando o Refugianimal, um site para abrigos pedirem ajuda com uma meta pequena para cada animal e prestarem contas a quem doou. Ele participa de um concurso internacional de tecnologia para animais.`,`Vocês testariam por 10 minutos e me diriam o que não funciona na rotina de um abrigo?\nhttps://refugianimal.org/abrigo.html`,"É uma demonstração: não há cobrança, nenhum pagamento é real e nenhum abrigo aparece sem autorização por escrito.","Se preferirem não participar, tudo bem. Obrigado pelo cuidado com os animais.");
+}
+const msg=c=>c.txt?.[tipo]??texto(c,tipo);
+const el=(t,x)=>{const e=document.createElement(t);e.textContent=x;return e};
+function lista(){
+  const f=document.activeElement?.dataset?.id,l=$("list");
+  l.replaceChildren(...S.map(c=>{const b=document.createElement("button");b.type="button";b.dataset.id=c.id;b.setAttribute("aria-pressed",c.id===cur);b.append(el("b",c.nome||"Sem nome"),el("small",c.sit));b.onclick=()=>abre(c.id);return b}));
+  const n=el("button","Novo abrigo");n.type="button";n.dataset.id="+";n.onclick=novo;l.append(n);
+  if(f)[...l.children].find(b=>b.dataset.id===f)?.focus();
+}
+function fields(){const c=C();if(!c)return;for(const k of F)if(document.activeElement!==$(k))$(k).value=c[k]??(k==="sit"?SIT[0]:"");for(const k of ME)if(document.activeElement!==$(k))$(k).value=me[k]}
+function saida(){
+  const c=C();$("ed").hidden=!c;$("vazio").hidden=!!c||!loaded;if(!c)return;
+  const m=msg(c),own=c.txt?.[tipo]!=null;if(document.activeElement!==$("msg"))$("msg").value=m;
+  $("orig").hidden=!own;$("note").textContent=own?"Texto editado à mão. Mudanças nos dados do abrigo não entram nele.":"O texto acompanha os dados do abrigo. Você também pode editar aqui.";
+  const t=tel(c.fone),k=$("chk"),avisos=[];k.className=t.err&&c.fone?"bad":"";
+  if(t.err)k.textContent=t.err;
+  else{
+    const uf=(c.uf||"").toUpperCase(),dup=S.find(x=>x.id!==c.id&&tel(x.fone).n===t.n);
+    if(dup)avisos.push(`Este número também está em ${dup.nome||"outro abrigo"}.`);
+    if(uf&&t.uf.length&&!t.uf.includes(uf))avisos.push(`O DDD é de ${t.uf.join(" ou ")}, mas o abrigo está em ${uf}.`);
+    if(t.fixo)avisos.push("É um telefone fixo. Confirme se ele tem WhatsApp.");
+    k.textContent=avisos.length?avisos.join(" "):`Número completo: ${t.show}`;if(avisos.length)k.className="bad";
+  }
+  const g=$("go"),nao=c.sit===SIT[5],eu=me.eu.trim(),ok=!t.err&&!nao&&eu&&m.trim();
+  if(ok){g.href=`https://wa.me/${t.n}?text=${encodeURIComponent(m)}`;g.removeAttribute("aria-disabled");g.textContent=`Abrir conversa com ${c.nome||"o abrigo"}, ${t.show}`}
+  else{g.removeAttribute("href");g.setAttribute("aria-disabled","true");g.textContent=nao?"Este abrigo não quis participar":t.err?"Informe um WhatsApp válido":!eu?"Informe seu nome em \"Como você se apresenta\"":"Escreva a mensagem"}
+  $("sent").disabled=!ok;
+  const s=Object.keys(TIPO).filter(x=>c.env?.[x]).map(x=>`${TIPO[x].split(",")[0]}: ${c.env[x]}`);
+  $("log").textContent=s.length?"Marcadas por você como enviadas. "+s.join("; ")+".":"";
+}
+function tudo(){lista();fields();saida()}
+function abre(id){cur=id;const s=C()?.sit;tipo=s===SIT[2]?"teste":s===SIT[3]?"autoriza":s===SIT[1]?"lembrete":"convite";$("tipo").value=tipo;document.activeElement?.blur?.();tudo()}
+
+// Gravação: uma por vez em cada documento, só com o que mudou
+// O banco troca o registro inteiro em set(); por isso set() só cria, e update() altera.
+const pend={},busy={},criar=new Set();let timer;
+async function put(p,d){
+  if(!criar.has(p))return db.doc(p).update(d);
+  const c=S.find(x=>"abrigos/"+x.id===p),{id,...tudo}=c||{};
+  await db.doc(p).set(p==="config/eu"?{...me}:c?tudo:d);criar.delete(p);
+}
+function status(x,bad){$("save").textContent=x;$("save").className=bad?"bad":"s"}
+function grava(path,patch){pend[path]={...pend[path],...patch};if(!db)return status("Sem acesso ao armazenamento. O que você digitar aqui não fica salvo.",true);status("Salvando.");clearTimeout(timer);timer=setTimeout(flush,500)}
+async function flush(){
+  for(const p of Object.keys(pend)){if(busy[p])continue;const d=pend[p];delete pend[p];busy[p]=1;
+    try{await put(p,d)}catch(e){busy[p]=0;if(e?.code==="invalid_argument"){status("Este registro não existe mais. Recarregue a página.",true);return}pend[p]={...d,...pend[p]};status("Não foi possível salvar. Vou tentar de novo em alguns segundos.",true);clearTimeout(timer);timer=setTimeout(flush,5000);return}
+    busy[p]=0}
+  if(Object.keys(pend).length)return flush();
+  if(!Object.values(busy).some(Boolean))status(OK);
+}
+const muda=p=>{const c=C();Object.assign(c,p);grava("abrigos/"+c.id,p)};
+function novo(){const id="a"+Date.now().toString(36),c={id,nome:"",sit:SIT[0],ord:Date.now()};S.push(c);criar.add("abrigos/"+id);const{id:_,...d}=c;grava("abrigos/"+id,d);abre(id);$("nome").focus()}
+
+for(const s of SIT)$("sit").append(new Option(s));for(const k in TIPO)$("tipo").append(new Option(TIPO[k],k));
+for(const k of F)$(k).addEventListener("input",()=>{if(!C())return;muda({[k]:k==="uf"?$(k).value.toUpperCase():$(k).value});if(k==="nome"||k==="sit")lista();saida()});
+for(const k of ME)$(k).addEventListener("input",()=>{me[k]=$(k).value;grava("config/eu",{[k]:me[k]});saida()});
+$("f").addEventListener("submit",e=>e.preventDefault());
+$("tipo").onchange=()=>{tipo=$("tipo").value;saida()};
+$("msg").addEventListener("input",()=>{const c=C();muda({txt:{...c.txt,[tipo]:$("msg").value}});saida()});
+$("orig").onclick=()=>{const c=C();muda({txt:{...c.txt,[tipo]:null}});saida()};
+$("sent").onclick=()=>{const c=C(),p={env:{...c.env,[tipo]:day()}};if(tipo==="convite"&&c.sit===SIT[0])p.sit=SIT[1];muda(p);tudo()};
+$("copy").onclick=async()=>{const b=$("copy");try{await navigator.clipboard.writeText($("msg").value);b.textContent="Copiado"}catch{$("msg").select();b.textContent="Selecionado: use Ctrl+C"}setTimeout(()=>b.textContent="Copiar texto",2500)};
+$("del").onclick=()=>{const b=$("del");if(undo!==cur){undo=cur;b.textContent="Toque de novo para remover";setTimeout(()=>{undo=null;b.textContent="Remover abrigo"},4000);return}
+  const id=cur;undo=null;b.textContent="Remover abrigo";S=S.filter(x=>x.id!==id);delete pend["abrigos/"+id];db?.doc("abrigos/"+id).delete().catch(()=>status("Não foi possível remover. Recarregue a página.",true));cur=S[0]?.id;cur?abre(cur):tudo()};
+
+// Neste site os contatos ficam no localStorage: nada vai para um servidor.
+const K="refugi-convites-v1";
+function local(){
+  const ouve=[],le=()=>JSON.parse(localStorage.getItem(K)||"{}"),avisa=()=>ouve.forEach(f=>f());
+  const salva=d=>{localStorage.setItem(K,JSON.stringify(d));avisa()},id=p=>p.split("/")[1];
+  const snap=(d,p)=>({id:id(p),exists:!!d[p],data:()=>d[p]});
+  addEventListener("storage",e=>{if(e.key===K||e.key===null)avisa()});le();
+  return{le,salva,
+    doc:p=>({set:async v=>{salva({...le(),[p]:v})},update:async v=>{const d=le();if(!d[p])throw{code:"invalid_argument"};salva({...d,[p]:{...d[p],...v}})},delete:async()=>{const d=le();delete d[p];salva(d)},onSnapshot:f=>{const g=()=>f(snap(le(),p));ouve.push(g);g()}}),
+    collection:c=>({onSnapshot:f=>{const g=()=>{const d=le();f({docs:Object.keys(d).filter(k=>k.startsWith(c+"/")).map(k=>snap(d,k))})};ouve.push(g);g()}})};
+}
+// Aceita só o formato conhecido, para um arquivo errado não estragar a lista.
+function limpa(o){
+  const d={},s=(v,n)=>typeof v==="string"?v.slice(0,n):"";
+  if(!o||o.tipo!=="refugianimal-convites"||typeof o.dados!=="object"||!o.dados)throw 0;
+  for(const [p,v] of Object.entries(o.dados)){
+    if(!v||typeof v!=="object")continue;
+    if(p==="config/eu"){d[p]={eu:s(v.eu,120),sobre:s(v.sobre,200)};continue}
+    if(!/^abrigos\/[\w-]{1,60}$/.test(p))continue;
+    const a={ord:Number(v.ord)||0,txt:{},env:{}};for(const k of F)a[k]=s(v[k],2000);if(!SIT.includes(a.sit))a.sit=SIT[0];
+    for(const k in TIPO){if(typeof v.txt?.[k]==="string")a.txt[k]=s(v.txt[k],4000);if(v.env?.[k])a.env[k]=s(v.env[k],20)}
+    d[p]=a}
+  return d;
+}
+$("exp").onclick=async()=>{clearTimeout(timer);await flush();if(!db)return;
+  const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([JSON.stringify({tipo:"refugianimal-convites",dados:db.le()},null,1)],{type:"application/json"}));a.download="convites-abrigos.json";a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);status("Cópia criada. Ela tem telefones: guarde em lugar seguro.")};
+$("imp").onclick=()=>$("arq").click();
+$("arq").onchange=async()=>{const f=$("arq").files[0];$("arq").value="";if(!f||!db)return;
+  try{const d=limpa(JSON.parse(await f.text())),n=Object.keys(d).filter(k=>k.startsWith("abrigos/")).length;await flush();db.salva({...db.le(),...d});if(cur)abre(cur);status(`Cópia aberta: ${n} ${n===1?"abrigo":"abrigos"}. ${OK}`)}
+  catch{status("Este arquivo não é uma cópia da lista de convites. Nada mudou.",true)}};
+addEventListener("pagehide",()=>{clearTimeout(timer);flush()});
+$("tipo").value=tipo;
+try{db=local();
+  db.doc("config/eu").onSnapshot(s=>{if(!s.exists)criar.add("config/eu");else{criar.delete("config/eu");me={eu:"",sobre:"",...s.data(),...pend["config/eu"]};fields();saida()}});
+  db.collection("abrigos").onSnapshot(q=>{const first=!loaded;loaded=true;
+    const n=q.docs.map(d=>({...d.data(),...pend["abrigos/"+d.id],id:d.id}));for(const x of S)if(!n.some(y=>y.id===x.id)&&criar.has("abrigos/"+x.id))n.push(x);
+    S=n.sort((a,b)=>(a.ord||0)-(b.ord||0));if(!C())cur=S[0]?.id;first&&cur?abre(cur):tudo()});
+  status(OK);
+}catch{db=null;loaded=true;tudo();status("O navegador bloqueou o armazenamento. O que você digitar não fica salvo.",true)}
+}
+</script></body></html>

@@ -10,3 +10,9 @@ test.csv
 *_images/
 *_metadata/
 *_sentiment/
+
+# Private contact lists from convite.html
+convites-*.json
+
+.vercel
+.env*

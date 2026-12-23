@@ -1,7 +1,7 @@
 const test = require("node:test"), assert = require("node:assert/strict");
 const fs = require("node:fs"), path = require("node:path"), vm = require("node:vm");
 const { site } = require("./helpers.js");
-const pages = fs.readdirSync(site).filter(f => f.endsWith(".html"));
+const pages = fs.readdirSync(site).filter(f => f.endsWith(".html") && f !== "convite.html");
 
 for (const page of pages) {
   const html = fs.readFileSync(path.join(site, page), "utf8");
@@ -22,3 +22,11 @@ for (const page of pages) {
     for (const [, f] of html.matchAll(/(?:href|src)="([\w.-]+\.(?:html|js|css))/g)) assert.ok(fs.existsSync(path.join(site, f)), f);
   });
 }
+
+test("convite.html: public, so it carries no contact and stays out of search", () => {
+  const html = fs.readFileSync(path.join(site, "convite.html"), "utf8");
+  assert.match(html, /<meta name="robots" content="noindex,nofollow">/);
+  assert.doesNotMatch(html, /wa\.me\/\d/);
+  assert.doesNotMatch(html, /"abrigos\/[\w-]+":/);
+  for (const page of pages) assert.ok(!fs.readFileSync(path.join(site, page), "utf8").includes("convite.html"), page);
+});
